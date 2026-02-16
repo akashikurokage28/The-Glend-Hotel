@@ -22,10 +22,25 @@
                      <p class="logo-title">The Glend Hotel</p>
                 </div>
 
-                <div class="sidebar">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contactpage">Contact Us</a></li>
+                </ul>
+
+                <div class="cta-btns">
+                    <a href="#" class="cta-btn">Reserve Now</a>
+                    <button class="menu-bar-btn"><i class="ri-menu-fill"></i></button>
+                </div>
+             </nav>
+
+             <nav class="sidebar">
                     <div class="sidebar-title">
-                        <i class="ri-arrow-left-fill"></i>
+                        <button class="ri-arrow-left-line close-menu-btn"></button>
                         <p>Main Menu</p>
+                        <div class="space"></div>
                     </div>
 
                     <ul class="nav-links">
@@ -36,17 +51,13 @@
                         <li><a href="#contactpage">Contact Us</a></li>
                     </ul>
 
-                    <button class="hotel-location">Business Area</button>
-                    <footer class="sidebar-copyright">
-                        <p>@ 2026 All Rights reserved. the glend hotel</p>
-                    </footer>
-                </div>
-
-                <div class="cta-btns">
-                    <a href="#" class="cta-btn">Reserve Now</a>
-                    <button class="menu-bar-btn"><i class="ri-menu-fill"></i></button>
-                </div>
-             </nav>
+                    <div class="footer-sidebar">
+                        <button class="hotel-location">Business Area</button>
+                        <footer class="sidebar-copyright">
+                            <p>© 2026 All Rights reserved. The Glend Hotel</p>
+                        </footer>
+                    </div>
+                </nav>
 
         <!-- Hero Section -->
          <section class="hero-section" id="home">
@@ -54,11 +65,95 @@
             <div class="hero-bg-wrapper">
                 <img src="./images/hero_bg.jpg" alt="The Glend Hotel's Hotel Building">
             </div>
+
+            <!-- Hero Text -->
+             <div class="hero-text">
+                <h1>The Heart of Panay. The Soul of Relaxation</h1>
+                <p>Authentic warmth for the modern traveler. Your comfort, our priority.</p>
+             </div>
          </section>
+
+         <form action="#" id="booking-section">
+            <div class="booking-contents">
+
+                <div class="selection">
+                    <div class="room-selection">
+
+                        <div class="left-side">
+                            <i class="ri-home-5-line"></i>
+                            <div class="descriptions">
+                                <h6>Room</h6>
+                                <p>Deluxe Twin Bed</p>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <button class="ri-arrow-down-s-line"></button>
+                        </div>
+                    </div>
+
+                    <!-- Divider -->
+                     <span class="divider"></span>
+
+                    <div class="room-selection">
+
+                        <div class="left-side">
+                            <i class="ri-calendar-check-line"></i>
+                            <div class="descriptions">
+                                <h6>Check-In</h6>
+                                <p>20 Mar 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <button class="ri-arrow-down-s-line"></button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="selection">
+                    <div class="room-selection">
+
+                        <div class="left-side">
+                            <i class="ri-home-5-line"></i>
+                            <div class="descriptions">
+                                <h6>Check-out</h6>
+                                <p>26 Mar 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <button class="ri-arrow-down-s-line"></button>
+                        </div>
+                    </div>
+
+                    <!-- Divider -->
+                     <span class="divider"></span>
+
+                    <div class="room-selection">
+
+                        <div class="left-side">
+                           <i class="ri-user-line"></i>
+                            <div class="descriptions">
+                                <h6>Guests</h6>
+                                <p>5 Guests</p>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <button class="ri-arrow-down-s-line"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" id="reserve-now-btn">Reserve Now</button>
+            </div>
+         </form>
      </main>
 
 
 
-    <script type="module" src="./js/script.js"></script>
+    <script src="./js/mobile-sidebar.js"></script>
 </body>
 </html>
